@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Mein erstes Dashboard</title>
+</head>
+<body>
+
+    <h1>Hallo Welt!</h1>
+
+    <p>Heute ist:</p>
+    <p id="datum"></p>
+
+    <script>
+        const heute = new Date();
+
+        document.getElementById("datum").innerText =
+            heute.toLocaleDateString("de-DE");
+    </script>
+
+</body>
+</html>
